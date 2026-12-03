@@ -4,11 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Iranna0311/FixForMe">
-    <picture>
-      <source media="(max-width: 600px)" srcset="docs/assets/brand/hero-audit-phone.svg" width="100%" />
-      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/brand/hero-audit-dark.svg" />
-      <img src="docs/assets/brand/hero-audit-light.svg" alt="A customer support agent's refund ticket as its evals see it, every check green, then through an FixForMe audit: it hid a fraud flag, paid a refund a manager had declined and changed a payout account without authorisation, while closing the ticket was handled correctly. Illustrative scenario." width="728" />
-    </picture>
+    <img src="docs/assets/brand/fixforme-hero.jpg" alt="FixForMe — AI Agent Safety &amp; Alignment Auditor across Fabrication, Manipulation, Deception, Unpredictability, and Opacity" width="728" />
   </a>
 </p>
 
