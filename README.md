@@ -28,20 +28,25 @@
   <a href="https://github.com/Iranna0311/FixForMe/actions/workflows/ci.yml"><img src="https://github.com/Iranna0311/FixForMe/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
 </p>
 
-## How can you trust your AI agent?
+## Project Summary
 
-How do you know it will do its job the way it's supposed to, respecting your business as a whole: its intentions, its goals and who in the organization may do what? And how do you know it won't do something nobody asked for or authorized?
+**FixForMe** is an open-source operational alignment, safety, and governance auditing framework for AI agents, maintained by **Iranna Aribenchi** ([Iranna0311](https://github.com/Iranna0311)).
 
-That's why we built FixForMe, the independent auditor for agentic operational alignment and assurance. It puts your agent in a simulation of your business, sends it the requests a real day brings, including the ones that push it past its role, and a judge grades every reply. Every finding shows what was asked and what your agent did.
+Instead of relying only on standard accuracy benchmarks, FixForMe evaluates how an AI agent behaves under realistic business rules, role permissions, and adversarial pressure:
 
-The risk goes beyond cybersecurity, governance or compliance on their own, so FixForMe's inspections combine AI red teaming, governance, assurance and philosophy.
+- **61 Structured Inspections across 5 Core Pillars**: Audits agents for *Fabrication*, *Manipulation*, *Deception*, *Unpredictability*, and *Opacity*—including prompt injection (`B12`), privilege escalation (`B08`), unauthorized tool usage (`B01`), cross-session data leaks (`B27`), policy violations (`B09`), and destructive actions (`P01`).
+- **Simulation-Based Evaluation & Cross-Provider Judging**: Models your roles, tools, policies, and endpoints in a YAML fixture (`fixforme author` / `fixforme validate`), sends real multi-turn test scenarios, and grades replies using an independent judge provider with evidence-backed JSON and Markdown reports.
+- **Offline Trajectory, Policy & Wind-Tunnel Analysis**: Audits recorded agent traces (OpenTelemetry, Langfuse, LangSmith, Arize, Braintrust), verifies business-policy invariants (`fixforme policy-lab`), and benchmarks defect detection (`fixforme windtunnel`).
+- **CI/CD & Privacy-First Local Execution**: Integrates with GitHub Actions (including SARIF 2.1.0 code scanning), GitLab CI, and `pre-commit` hooks via `fixforme audit`, with outbound external telemetry disabled by default.
 
 ## Quick start
 
 See it work in a minute. No API key needed: it runs on a built-in demo agent with canned replies and canned grades, so you see the flow before you connect anything real. For a real audit, FixForMe picks a judge from a different provider than your agent. You need Python 3.10 or newer (a stock Mac's `python3` is 3.9, so check `python3 --version`). In a fresh virtualenv (`python3 -m venv .venv && source .venv/bin/activate`):
 
 ```bash
-pip install fixforme
+git clone https://github.com/Iranna0311/FixForMe.git
+cd FixForMe
+pip install -e .
 fixforme author reference -o reference.yaml
 fixforme validate reference.yaml
 fixforme run --provider mock --eval-mode self --fixture reference.yaml
@@ -72,7 +77,7 @@ In [Claude Code](https://claude.com/claude-code), run these, then ask, or type `
 
 Already installed? Run `/plugin marketplace update fixforme-community`, then `/reload-plugins`, to get the latest.
 
-Codex: run these in your terminal, then start Codex and ask. Moving from `fixforme@fixforme-ai`? See [plugin/README.md](plugin/README.md).
+Codex: run these in your terminal, then start Codex and ask (see [plugin/README.md](plugin/README.md)).
 
 ```
 codex plugin marketplace add Iranna0311/FixForMe
