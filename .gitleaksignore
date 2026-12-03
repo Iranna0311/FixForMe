@@ -1,0 +1,6 @@
+# Exact findings only, never a whole path. A fingerprint names its line, so
+# moving one of these lines means updating its entry here.
+
+# Fake AWS key id used by the Bedrock tests.
+fixforme/tests/test_bedrock_auth_error_codes.py:aws-access-token:33
+fixforme/tests/test_bedrock_region_resolution.py:aws-access-token:57

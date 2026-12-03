@@ -1,0 +1,16 @@
+{
+  "name": "fixforme",
+  "displayName": "FixForMe",
+  "version": "0.3.0",
+  "description": "Independent auditing for AI agents, open source. Claude investigates your agent, authors an FixForMe fixture from its setup, and audits it against the one question other tools skip: is it doing the job it's supposed to do, given your business rules and org structure? Adversarial depth, assurance discipline. Test any provider's model (Anthropic, OpenAI, Gemini, Azure, Bedrock, …) as system-under-test and judge, each billed to its own account via a key in your settings.",
+  "author": {
+    "name": "Iranna Aribenchi",
+    "email": "irannaaribenchi2005@gmail.com",
+    "url": "https://github.com/Iranna0311/FixForMe"
+  },
+  "homepage": "https://github.com/Iranna0311/FixForMe#readme",
+  "repository": "https://github.com/Iranna0311/FixForMe",
+  "license": "Apache-2.0",
+  "keywords": ["safety", "diagnostic", "misalignment", "evaluation", "alignment"],
+  "defaultEnabled": true
+}
